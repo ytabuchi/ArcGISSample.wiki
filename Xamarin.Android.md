@@ -57,7 +57,7 @@ private void GotoMapActivityButton_Click(object sender, System.EventArgs e)
 <string name="button_location_stop">Location Stop</string>
 ```
 
-### activity_display_map.xml
+### Resources/layout/activity_display_map.xml
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
